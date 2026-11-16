@@ -11,7 +11,6 @@ cleanup:
   - /share/tomlplusplus
   - /share/qlogging-categories6
   - /share/man
-  - /share/PrismLauncher
   - /include
 
 finish-args:
