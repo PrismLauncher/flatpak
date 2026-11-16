@@ -5,19 +5,10 @@ sdk: org.kde.Sdk
 command: prismlauncher-wrapper
 sdk-extensions:
   - org.freedesktop.Sdk.Extension.openjdk17
-add-extensions:
-  org.prismlauncher.PrismLauncher.Extension:
-    directory: extensions
-    add-ld-path: lib
-    subdirectories: true
-    no-autodownload: true
-    autodelete: true
 cleanup:
   - /include
   - /lib/cmake
   - /lib/pkgconfig
-cleanup-commands:
-  - mkdir -p ${FLATPAK_DEST}/extensions
 
 finish-args:
   - --share=ipc
