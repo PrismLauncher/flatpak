@@ -39,11 +39,16 @@ finish-args:
 
 modules:
   - modules/cmark.yml
+  - modules/tomlplusplus.yml
+
   # Text to Speech in the game
   - modules/flite.yml
+
+  # Required for older Minecraft versions
+  - modules/xrandr.yml
+
   # Our patches improve native Wayland support
   - modules/glfw.yml
-  - modules/tomlplusplus.yml
 
   - name: prismlauncher
     buildsystem: cmake-ninja
