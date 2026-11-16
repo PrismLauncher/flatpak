@@ -9,3 +9,6 @@ sources:
       project-id: 14957
       stable-only: true
       url-template: https://xorg.freedesktop.org/archive/individual/app/xrandr-$version.tar.xz
+cleanup:
+  - /share/man
+  - /bin/xkeystone

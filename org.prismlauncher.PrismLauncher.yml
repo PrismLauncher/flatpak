@@ -7,11 +7,9 @@ sdk-extensions:
   - org.freedesktop.Sdk.Extension.openjdk17
 
 cleanup:
-  - /lib
-  - /share/tomlplusplus
-  - /share/qlogging-categories6
-  - /share/man
   - /include
+  - /lib/cmake
+  - /lib/pkgconfig
 
 finish-args:
   - --share=ipc
