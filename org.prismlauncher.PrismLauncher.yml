@@ -67,8 +67,6 @@ modules:
       - -DLauncher_ENABLE_JAVA_DOWNLOADER=ON
       - -DCMAKE_BUILD_TYPE=RelWithDebInfo
     run-tests: true
-    post-install:
-      - desktop-file-edit --set-key Exec --set-value prismlauncher-wrapper /app/share/applications/org.prismlauncher.PrismLauncher.desktop
     sources:
       - type: git
         url: https://github.com/PrismLauncher/PrismLauncher
@@ -77,8 +75,9 @@ modules:
   - name: enhance
     buildsystem: simple
     build-commands:
-      - install -Dm755 prismlauncher /app/bin/prismlauncher-wrapper
+      - mv /app/bin/prismlauncher /app/bin/prismrun
+      - install -Dm755 prismlauncher /app/bin/prismlauncher
     sources:
-      # Sets up Discord RPC.
+      # Sets up misc integrations with gamemode, mangohud, Discord RPC, etc.
       - type: file
         path: scripts/prismlauncher
