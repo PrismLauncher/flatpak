@@ -2,7 +2,7 @@ id: org.prismlauncher.PrismLauncher
 runtime: org.kde.Platform
 runtime-version: '6.11'
 sdk: org.kde.Sdk
-command: prismlauncher-wrapper
+command: prismlauncher
 sdk-extensions:
   - org.freedesktop.Sdk.Extension.openjdk17
 cleanup:
